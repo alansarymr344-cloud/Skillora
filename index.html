@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Model Canvas - English Version</title>
+    <style>
+        :root {
+            --primary: #1a237e;
+            --secondary: #303f9f;
+            --bg-gray: #f8f9fa;
+            --border-color: #bdc3c7;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-gray);
+            margin: 0;
+            padding: 20px;
+            color: #2c3e50;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .bmc-container {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            grid-template-rows: repeat(2, 1fr);
+            gap: 10px;
+            max-width: 1200px;
+            margin: auto;
+            background-color: #fff;
+            padding: 15px;
+            border: 2px solid var(--primary);
+            border-radius: 8px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .bmc-cell {
+            border: 1px solid var(--border-color);
+            padding: 15px;
+            min-height: 200px;
+            background: white;
+        }
+        .bmc-cell h3 {
+            font-size: 11pt;
+            margin: 0 0 15px 0;
+            color: white;
+            background-color: var(--secondary);
+            padding: 8px;
+            text-align: center;
+            border-radius: 4px;
+        }
+        .bmc-cell ul {
+            padding-left: 20px;
+            margin: 0;
+            font-size: 10pt;
+        }
+        .bmc-cell li {
+            margin-bottom: 8px;
+        }
+        .full-height { grid-row: span 2; }
+
+        @media (max-width: 900px) {
+            .bmc-container {
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: auto;
+            }
+            .full-height { grid-row: auto; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>Business Model Canvas</h1>
+    <p>Educational Platform Project Analysis</p>
+</div>
+
+<div class="bmc-container">
+    <!-- Key Partners -->
+    <div class="bmc-cell full-height">
+        <h3>Key Partners</h3>
+        <ul>
+            <li>Infrastructure Partners (Servers)</li>
+            <li>Ad Agencies</li>
+            <li>Content Partners (Specialized Doctors)</li>
+        </ul>
+    </div>
+
+    <!-- Key Activities -->
+    <div class="bmc-cell">
+        <h3>Key Activities</h3>
+        <ul>
+            <li>Platform Development & Maintenance</li>
+            <li>Digital Marketing</li>
+            <li>Content Creation & Curation</li>
+            <li>Student Mentorship</li>
+        </ul>
+    </div>
+
+    <!-- Value Propositions -->
+    <div class="bmc-cell full-height">
+        <h3>Value Propositions</h3>
+        <ul>
+            <li><strong>Basic:</strong> High quality, general discussion forum.</li>
+            <li><strong>Premium:</strong> Full access, Offline mode, Certificates, Quizzes, Technical support.</li>
+            <li><strong>Ultimate:</strong> Private Mentorship, Progress tracking, Competitions, Scholarships.</li>
+        </ul>
+    </div>
+
+    <!-- Customer Relationships -->
+    <div class="bmc-cell">
+        <h3>Customer Relationships</h3>
+        <ul>
+            <li>Distraction-free environment</li>
+            <li>Points & Rewards system</li>
+            <li>Competitions & Merit scholarships</li>
+            <li>Support for underperforming students</li>
+        </ul>
+    </div>
+
+    <!-- Customer Segments -->
+    <div class="bmc-cell full-height">
+        <h3>Customer Segments</h3>
+        <ul>
+            <li>Students (Medical/General)</li>
+            <li>Educational Institutions (B2B)</li>
+            <li>Content Creators (Doctors/Lecturers)</li>
+        </ul>
+    </div>
+
+    <!-- Key Resources -->
+    <div class="bmc-cell">
+        <h3>Key Resources</h3>
+        <ul>
+            <li>Human Resources (Doctors, Devs, Support)</li>
+            <li>Cloud Servers & Infrastructure</li>
+            <li>Financial Capital</li>
+        </ul>
+    </div>
+
+    <!-- Channels -->
+    <div class="bmc-cell">
+        <h3>Channels</h3>
+        <ul>
+            <li>Social Media Platforms</li>
+            <li>Direct Online Advertising</li>
+            <li>B2B University Partnerships</li>
+        </ul>
+    </div>
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detailed Financial Flowchart - Skillora</title>
+    <style>
+        :root {
+            --primary: #1a237e;
+            --secondary: #303f9f;
+            --accent: #2e7d32;
+            --danger: #c62828;
+            --neutral: #607d8b;
+            --bg: #f8f9fa;
+        }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background: var(--bg); margin: 0; padding: 20px; line-height: 1.6; }
+        .flow-container { max-width: 1100px; margin: auto; display: flex; flex-direction: column; align-items: center; }
+        
+        /* Box Styles */
+        .box { background: white; border: 2px solid var(--primary); border-radius: 10px; padding: 15px; width: 90%; margin: 10px 0; position: relative; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .box-header { font-weight: bold; color: var(--primary); border-bottom: 1px solid #ddd; margin-bottom: 10px; display: block; font-size: 1.1em; }
+        
+        .revenue-box { border-color: var(--accent); background: #f1f8e9; }
+        .cost-box { border-color: var(--danger); background: #ffebee; }
+        .process-box { border-color: var(--secondary); background: #e8eaf6; }
+        
+        /* Layout Helpers */
+        .split-row { display: flex; justify-content: space-between; width: 95%; gap: 15px; margin: 15px 0; }
+        .small-box { flex: 1; border: 1px solid #ccc; background: white; padding: 10px; border-radius: 8px; font-size: 0.9em; }
+        
+        /* Math Styling */
+        .math { font-family: 'Courier New', monospace; font-weight: bold; background: #fff; padding: 2px 5px; border-radius: 4px; color: #333; direction: ltr; display: inline-block; }
+        .total-val { font-size: 1.4em; font-weight: bold; color: var(--danger); }
+        .profit-val { font-size: 1.8em; color: var(--accent); font-weight: bold; }
+        
+        /* Arrows */
+        .arrow { font-size: 24px; color: var(--neutral); margin: 5px 0; }
+
+        ul { padding-left: 20px; margin: 5px 0; }
+        li { margin-bottom: 5px; }
+        
+        .bonus-section { border-top: 2px dashed #ccc; margin-top: 10px; padding-top: 10px; background: #fffde7; border-radius: 5px; padding: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="flow-container">
+    <div style="text-align: center; margin-bottom: 20px;">
+        <h1 style="color: var(--primary);">Skillora Budget Flowchart (3 Months)</h1>
+        <p>Full analysis based on the calculated steps in the project draft</p>
+    </div>
+
+    <div class="box revenue-box">
+        <span class="box-header">1. Revenue Streams</span>
+        <div class="split-row">
+            <div class="small-box">
+                <strong>Basic Tier:</strong> 70 Students<br>
+                1,500 EGP / 3 Months<br>
+                <span class="math">70 * 1500 = 105,000</span>
+            </div>
+            <div class="small-box">
+                <strong>Premium/Plus Tier:</strong> 50 Students<br>
+                3,000 EGP / 3 Months<br>
+                <span class="math">50 * 3000 = 150,000</span>
+            </div>
+            <div class="small-box">
+                <strong>Ultimate Tier:</strong> 30 Students<br>
+                3,600 EGP / 3 Months<br>
+                <span class="math">30 * 3600 = 108,000</span>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 10px;">
+            <strong>Business Material (B2B):</strong> <span class="math">30,000</span><br>
+            <span class="profit-val">Total Revenue = 393,000 EGP</span>
+        </div>
+    </div>
+
+    <div class="arrow">⬇</div>
+
+    <div class="box cost-box">
+        <span class="box-header">2. Doctors' Share (35% of Revenue)</span>
+        <ul>
+            <li>Basic: <span class="math">35% * 105,000 = 36,750</span></li>
+            <li>Premium: <span class="math">35% * 150,000 = 52,500</span></li>
+            <li>Ultimate: <span class="math">35% * 108,000 = 37,800</span></li>
+            <li>B2B Share (Optional): <span class="math">35% * 30,000 = 10,500</span></li>
+        </ul>
+        <div style="text-align: center; border-top: 1px solid #ddd; padding-top: 10px;">
+            <span class="total-val">Total Doctors' Share = 137,550 EGP</span>
+        </div>
+    </div>
+
+    <div class="arrow">⬇</div>
+
+    <div class="box cost-box">
+        <span class="box-header">3. Operational Costs (3 Months)</span>
+        <div class="grid-layout" style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+            <div class="small-box">Technical Support: <span class="math">12,000</span></div>
+            <div class="small-box">Mentor (Follow-up): <span class="math">18,000</span></div>
+            <div class="small-box">Servers: <span class="math">985</span></div>
+            <div class="small-box">Cybersecurity: <span class="math">9,000</span></div>
+            <div class="small-box">Maintenance & Editing: <span class="math">9,000</span></div>
+            <div class="small-box">Marketing & Ads: <span class="math">18,000</span></div>
+        </div>
+        <div style="text-align: center; margin-top: 10px;">
+            <span class="total-val">Total Operations = 66,985 EGP</span>
+        </div>
+    </div>
+
+    <div class="arrow">⬇</div>
+
+    <div class="box process-box">
+        <span class="box-header">4. Student Bonus System - 50 Students</span>
+        <div class="bonus-section">
+            <strong>A- Students with 100% Grade (20 students):</strong><br>
+            20 students * 20 EGP * 3 months = <span class="math">1,200</span>
+        </div>
+        <div class="bonus-section">
+            <strong>B- Students with 90-100% Grade (30 students):</strong><br>
+            30 students * 10 EGP * 3 months = <span class="math">900</span>
+        </div>
+        <div style="text-align: center; margin-top: 10px;">
+            <span class="total-val">Total Bonus = 2,100 EGP</span>
+        </div>
+    </div>
+
+    <div class="arrow">⬇</div>
+
+    <div class="box" style="border-color: var(--accent); background: #e8f5e9; text-align: center;">
+        <span class="box-header">5. Summary & Final Profit</span>
+        <p>Total Revenue: <span class="math">393,000</span></p>
+        <p>Total Costs: <span class="math">137,550 (Docs) + 66,985 (Ops) + 2,100 (Bonus) = 206,635</span></p>
+        <hr>
+        <div class="profit-val">Final Net Profit = 186,365 EGP</div>
+    </div>
+</div>
+
+</body>
+</html>
